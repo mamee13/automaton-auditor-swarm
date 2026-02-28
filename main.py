@@ -129,6 +129,8 @@ def main():
         console.print(f"[red]Execution failed: {str(e)}[/red]")
         import traceback
 
+import utils.transport
+import utils.session
         traceback.print_exc()
         sys.exit(1)
 
